@@ -66,6 +66,11 @@ If you have a local installation, open a terminal on Spark's installation folder
 bin/spark-class.cmd org.apache.spark.deploy.history.HistoryServer
 ```
 
+this in linux
+```
+./sbin/start-history-server.sh 
+```
+
 In either case, the UI will be available at [http://localhost:18080](http://localhost:18080).
 
 ### Deployment
